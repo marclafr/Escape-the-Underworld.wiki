@@ -12,41 +12,69 @@ The only way known to enter the underworld for a human is that some wizards or w
 
 ##NPCs
 
-Hades: God and ruler of the Underworld, he could help you if you have its statue (see special feature); otherwise you will not be able to enter his palace.
+###Friendly:
 
-The ferryman Charon: Can transport you through all rivers if you pay him with coins distributed in the map.
+- Friendly shadow: A shadow that exchanges souls for items or vice versa.
 
-Shadows from the undead: Give some items.
+###Enemies:
+You will have to kill not everyone, but some of them to get a better equipment and be able to defeat Cerberus.
 
-Some of the last ones could be crazy and attack you, so also enemies together with other mythical creatures (e.g.: centaurs, harpies, hydra, etc.).
+- Harpy: the only one that moves around the map and if she saws you, will attack you.
+
+- Centaur.
+
+- Hydra.
+
+- Minotaur.
+
+- Medusa.
+
+- Crazy undead.
+
+- Undead horde.
+
+- Manticore.
+
+- Cyclop.
+
+- Spirit.
+
+- Shadow.
+
+- Cerberus: The final boss. tour objective is to kill him in order to escape this world.
 
 ##Items
 
-Different kinds of weapons (e.g.: sword, axe, shield, etc.) with 2 basic status: damage and block chance.
+- Different kinds of weapons (e.g.: sword, axe, shield, etc.) with 2 basic stats: damage and block chance.
 
-Coins used for the ferryman Charon.
+- Armours and shields: with defense and block chance stats.
 
-God Statues (see special feature).
+- Arrows and a quiver: in order to use bows.
+
+- Coins used for the ferryman Charon.
+
+- Keys to open doors.
+
+- Special artifact: Good ending or bad ending of the game deppending if you got it.
+
+- God Statues (see special feature).
 
 ##Special feature
 
 The special feature is that there will be distributed different God Statues, each one will do a different thing. E.g.:
 
-* Hades’ Statue: Explained before.
-* Hephaestus’s Statue: Upgrade one weapon. (God of blacksmith’s).
-* Aphrodite’s Statue: Reduces the damage taken in one combat. (Goddess of love & beauty).
-
-I will add more, each one with a logical use according to what the god is about.
-
-Also I thought about adding a level system (the game will be kind of an RPG) and a point system (number of God Statues found, explored all places, etc.).
+* Hades’ Statue: Upgrades bows damage, but also the centaur damage.
+* Hephaestus’s Statue: Upgrade equipment. (God of blacksmith’s).
+* Aphrodite’s Statue: Heals you over time. (Goddess of love & beauty).
+* Chronos’ Statue: Reduces your special abilities cooldown.
 
 ##Win conditions
 
-In order to win the game your objective is to find the exit and return to your city, but there are two options:
+In order to win the game your objective is to find the exit and defeat Cerberus in order to return to your city, but there are two endings:
 
 * You got the artefact and then are able to save your empire, which is the good ending.
 * You didn’t find the artefact and you survive, but your empire and your loved ones are condemned.
 
 ##Lose condition
 
-Once your hit points go down to 0 or less, this is caused by being attacked by an enemy or if you go to far into the Phelgethon river (which is made of fire).
+Once your hit points go down to 0 or less, this is caused by being attacked by an enemy.
