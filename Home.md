@@ -45,13 +45,15 @@ You will have to kill not everyone, but some of them to get a better equipment a
 
 ##Items
 
-- Different kinds of weapons (e.g.: sword, axe, shield, etc.) with 2 basic stats: damage and block chance.
+- Weapons: with one basic stat: damage (some of them have a small block chance).
 
-- Armours and shields: with defense and block chance stats.
+- Armours: with mainly defense and also some block chance.
+
+- Shields: with mainly block chance and also some defense.
 
 - Arrows and a quiver: in order to use bows.
 
-- Coins used for the ferryman Charon.
+- Coins needed to cross the river with the ferryman Charon.
 
 - Keys to open doors.
 
