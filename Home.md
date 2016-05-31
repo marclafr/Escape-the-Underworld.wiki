@@ -42,6 +42,7 @@ You will have to kill not everyone, but some of them to get a better equipment a
 - Shadow.
 
 - Cerberus: The final boss. tour objective is to kill him in order to escape this world.
+He has 2 stages, when his hitpoints are reduces he will be enraged and will deal more damage, plus their attacks will be harder to dodge.
 
 ##Items
 
